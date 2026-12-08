@@ -13,7 +13,7 @@ android {
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.hooshina.m8k3xp"
+    applicationId = "ir.hooshina.app"
     minSdk = 24
     targetSdk = 36
     versionCode = 1
