@@ -1,0 +1,6 @@
+{
+  "name": "هوشینا",
+  "description": "اپلیکیشن آموزش بازی‌محور هوش مصنوعی به زبان فارسی با همراهی ربات هوشی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
