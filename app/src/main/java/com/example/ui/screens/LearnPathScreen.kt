@@ -167,12 +167,13 @@ fun LearnPathScreen(
                     // Brand Robot Logo + Name + Current Unit (right side in RTL)
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Image(
-                            painter = painterResource(id = R.drawable.hooshina_robot_icon_1796767456049),
+                            painter = painterResource(id = R.drawable.ic_launcher_fg),
                             contentDescription = "لوگوی هوشینا",
                             contentScale = ContentScale.Crop,
                             modifier = Modifier
                                 .size(32.dp)
                                 .clip(CircleShape)
+                                .background(Color(0xFF6DCC16))
                                 .border(1.5.dp, LocalHooshinaColors.current.primary, CircleShape),
                         )
                         Spacer(modifier = Modifier.width(6.dp))

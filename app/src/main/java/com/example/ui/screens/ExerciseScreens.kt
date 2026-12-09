@@ -1094,12 +1094,12 @@ fun LessonCompleteScreen(
                             .weight(1f)
                             .verticalScroll(rememberScrollState()),
                         horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center,
+                        verticalArrangement = Arrangement.SpaceEvenly,
                     ) {
                         HoshiMascot(
                             mood = HoshiMood.CELEBRATING,
                             outfitId = equippedOutfit,
-                            size = 158.dp,
+                            size = 200.dp,
                             modifier = Modifier.scale(heroScale),
                         )
                         Spacer(modifier = Modifier.height(14.dp))
@@ -1220,6 +1220,7 @@ fun LessonCompleteScreen(
                         }
                     }
 
+                    Spacer(modifier = Modifier.height(12.dp))
                     ChunkyButton(
                         onClick = onContinue,
                         brush = DarkBlueButtonBrush,

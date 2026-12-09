@@ -199,7 +199,7 @@ fun PracticeScreen(
                     modifier = Modifier
                         .widthIn(max = 600.dp)
                         .fillMaxWidth()
-                        .padding(bottom = 10.dp),
+                        .padding(bottom = 12.dp),
                 ) {
                     Text(
                         text = ex.prompt,
@@ -596,7 +596,7 @@ fun ShopScreen(
 
                 Spacer(modifier = Modifier.height(18.dp))
                 Text(
-                    text = "قدرت‌ها و کمک‌یارها",
+                    text = "قدرت‌ها و کمک‌یارها ⚡",
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.Bold,
                 )
@@ -609,10 +609,10 @@ fun ShopScreen(
                 modifier = Modifier
                     .widthIn(max = 600.dp)
                     .fillMaxWidth()
-                    .padding(bottom = 10.dp),
+                    .padding(bottom = 12.dp),
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(text = item.emoji, fontSize = 36.sp)
+                    Text(text = item.emoji, fontSize = 44.sp)
                     Spacer(modifier = Modifier.width(12.dp))
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
@@ -622,7 +622,7 @@ fun ShopScreen(
                         )
                         Text(
                             text = item.description,
-                            style = MaterialTheme.typography.bodySmall,
+                            style = MaterialTheme.typography.bodyMedium,
                             color = LocalHooshinaColors.current.mutedText,
                         )
                     }
@@ -632,7 +632,7 @@ fun ShopScreen(
                         enabled = userState.gems >= item.priceGems,
                         brush = DarkBlueButtonBrush,
                         shadowColor = DarkRoyalBlueDeep,
-                        height = 42.dp,
+                        height = 48.dp,
                         testTag = "buy_${item.id}",
                     ) {
                         Text("${toPersianDigits(item.priceGems)} 💎", fontWeight = FontWeight.Bold)
@@ -645,7 +645,7 @@ fun ShopScreen(
             Column(modifier = Modifier.widthIn(max = 600.dp).fillMaxWidth()) {
                 Spacer(modifier = Modifier.height(14.dp))
                 Text(
-                    text = "لباس‌ها و استایل هوشی",
+                    text = "لباس‌ها و استایل هوشی 👕",
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.Bold,
                 )
@@ -661,11 +661,11 @@ fun ShopScreen(
                 modifier = Modifier
                     .widthIn(max = 600.dp)
                     .fillMaxWidth()
-                    .padding(bottom = 10.dp),
+                    .padding(bottom = 12.dp),
                 borderColor = if (equipped) LocalHooshinaColors.current.primary else LocalHooshinaColors.current.cardBorder,
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(text = item.emoji, fontSize = 36.sp)
+                    Text(text = item.emoji, fontSize = 44.sp)
                     Spacer(modifier = Modifier.width(12.dp))
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
@@ -675,7 +675,7 @@ fun ShopScreen(
                         )
                         Text(
                             text = item.description,
-                            style = MaterialTheme.typography.bodySmall,
+                            style = MaterialTheme.typography.bodyMedium,
                             color = LocalHooshinaColors.current.mutedText,
                         )
                     }
@@ -685,7 +685,7 @@ fun ShopScreen(
                         enabled = owned || userState.gems >= item.priceGems,
                         containerColor = if (equipped) SuccessGreen else DarkRoyalBlue,
                         shadowColor = if (equipped) SuccessGreenDark else DarkRoyalBlueDeep,
-                        height = 42.dp,
+                        height = 48.dp,
                         testTag = "shop_outfit_${item.id}",
                     ) {
                         Text(
