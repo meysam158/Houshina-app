@@ -25,6 +25,8 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
@@ -120,6 +122,7 @@ fun ChunkyButton(
     Box(
         modifier = modifier
             .height(height + lipHeight)
+            .width(IntrinsicSize.Max)
             .graphicsLayer {
                 scaleX = pressScale
                 scaleY = pressScale
